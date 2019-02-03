@@ -50,6 +50,7 @@ __OR__ alternatively use the script at `scripts/install_wt.sh` doing the steps a
     sudo mkdir /etc/fennec
     sudo chown -R `whoami` /etc/fennec
     mv build/libs/fennec.jar /etc/fennec
+    mv deps/* /etc/fennec/deps/
     ```
     
 __OR__ alternatively use the script at `scripts/install_fe.sh` doing the steps above all at once.
