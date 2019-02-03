@@ -1,6 +1,9 @@
+## Preliminary
+Be sure you did [the installation](https://github.com/fennecdb/fennec/wiki/Installation) first before you proceed. 
+
+
 ## Running the Server
 
-Be sure you did [the installation](https://github.com/fennecdb/fennec/wiki/Installation) first before you proceed. 
 
 Starting fennec is at this moment pretty barebones. This probably will change in the near future. 
 
